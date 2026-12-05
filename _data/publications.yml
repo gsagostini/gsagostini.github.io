@@ -23,6 +23,7 @@
   venue: "EAAMO 2026 (non-archival)"
   year: 2026
   group: working
+  abstract: "https://dl.acm.org/doi/10.1145/3846167.3848611"
 
 - title: "Quantifying Spatiotemporal Gaps in Accessibility with Fine-Grained, Open-Source Amenity Datasets"
   authors: "Gabriel Agostini, Zhixuan Qi, Katelyn Liu, Shreya Sriram, Esther Li, Emma Pierson, Nikhil Garg"
@@ -31,6 +32,9 @@
 - title: "The Forest from the Trees: Lessons on Public-Sector Deployment from an Academic Collaboration with NYC Department of Parks and Recreation"
   authors: "Erica Chiang, Katelyn Liu, Anum Ahmad, Zhi Liu, Gabriel Agostini, Tyler Gibson, Uma Bhandaram, Nikhil Garg"
   group: working
+  venue: "arXiv preprint"
+  year: 2026
+  paper: "https://arxiv.org/abs/2612.02312v1"
 
 # ── Published ────────────────────────────────────────────────────────────────
 
